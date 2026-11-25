@@ -1,5 +1,4 @@
 """
-====================================================================
  PETA MATERI (cari tanda "[MATERI n]" di kode untuk melihat contohnya)
    [MATERI 1] Tipe data dan operator
    [MATERI 2] Predikat (fungsi yang mengembalikan True / False)
@@ -12,15 +11,11 @@
    [MATERI 9] Dictionary
    [MATERI 10] Fungsi (def)
    [MATERI 11] Searching (linear search dan binary search)
-=====================================================================
 """
 
 import random  # modul bawaan Python untuk membuat angka acak
 
-
-# =====================================================================
 # BAGIAN A - DATA GLOBAL
-# =====================================================================
 
 # [MATERI 8] TUPLE
 # Tuple dipakai karena isinya TETAP (immutable): nama menu tidak boleh
@@ -44,11 +39,10 @@ LEVEL = {
 leaderboard = []
 
 
-# =====================================================================
 # BAGIAN B - PREDIKAT
+
 # [MATERI 2] Predikat = fungsi yang HASILNYA hanya True atau False.
 # Biasanya namanya diawali "apakah_" / "is_" supaya mudah dikenali.
-# =====================================================================
 
 def apakah_angka(teks):
     """Cek apakah teks isinya angka bulat positif saja.
@@ -77,11 +71,9 @@ def apakah_prima(angka):
             return False
     return True
 
-
-# =====================================================================
 # BAGIAN C - SEARCHING
+
 # [MATERI 11] Dua algoritma pencarian dasar.
-# =====================================================================
 
 def linear_search(daftar, target):
     """LINEAR SEARCH: cek satu per satu dari awal sampai akhir.
@@ -128,10 +120,10 @@ def cari_pemain(nama_dicari):
     return hasil
 
 
-# =====================================================================
+
 # BAGIAN D - FUNGSI LOGIKA GAME
+
 # [MATERI 10] Fungsi dengan parameter, nilai default, dan return.
-# =====================================================================
 
 def beri_petunjuk(rahasia, tebakan):
     """Memberi petunjuk dengan NESTED IF (if di dalam if).
@@ -211,9 +203,7 @@ def tampilkan_riwayat(riwayat):
         print(f"  3 tebakan terakhir: {riwayat[-3:]}")
 
 
-# =====================================================================
 # BAGIAN E - GAME UTAMA
-# =====================================================================
 
 def main_game():
     """Satu ronde permainan. Menggabungkan hampir semua materi."""
@@ -294,9 +284,7 @@ def tampilkan_analisis_binary(rahasia, batas_min, batas_max, tebakan_pemain):
         print("  Tips: selalu tebak angka TENGAH dari rentang yang tersisa.")
 
 
-# =====================================================================
 # BAGIAN F - LEADERBOARD (LIST + DICTIONARY + SORTING)
-# =====================================================================
 
 def simpan_ke_leaderboard(skor, nama_level, percobaan):
     """Meminta nama pemain, lalu menyimpan datanya sebagai dictionary."""
@@ -367,9 +355,7 @@ def cara_bermain():
 ==========================================""")
 
 
-# =====================================================================
 # BAGIAN G - PROGRAM UTAMA
-# =====================================================================
 
 def tampilkan_menu():
     """Menampilkan menu dari TUPLE MENU_UTAMA dengan nomor otomatis."""
